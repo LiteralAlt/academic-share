@@ -1,1 +1,1 @@
-# academic-share
+# Academic-Share
